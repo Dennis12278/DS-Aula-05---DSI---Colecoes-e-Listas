@@ -8,11 +8,17 @@
     "net10.0": []
   },
   "packageFolders": {
+<<<<<<< HEAD
     "C:\\Users\\Dennis\\.nuget\\packages\\": {}
+=======
+    "D:\\NugetPackages": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827
   },
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\Dennis\\Downloads\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\Aula04Colecoes.csproj",
       "projectName": "Aula04Colecoes",
       "projectPath": "C:\\Users\\Dennis\\Downloads\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\Aula04Colecoes.csproj",
@@ -21,11 +27,31 @@
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Dennis\\AppData\\Roaming\\NuGet\\NuGet.Config"
+=======
+      "projectUniqueName": "D:\\2DS\\DS-Luiz\\A05 17-03-2026\\DS---Aula04-Colecoes-main\\Aula04Colecoes.csproj",
+      "projectName": "Aula04Colecoes",
+      "projectPath": "D:\\2DS\\DS-Luiz\\A05 17-03-2026\\DS---Aula04-Colecoes-main\\Aula04Colecoes.csproj",
+      "packagesPath": "D:\\NugetPackages",
+      "outputPath": "D:\\2DS\\DS-Luiz\\A05 17-03-2026\\DS---Aula04-Colecoes-main\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\etechas\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
+<<<<<<< HEAD
+=======
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -65,7 +91,11 @@
             "privateAssets": "all"
           }
         },
+<<<<<<< HEAD
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
+=======
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

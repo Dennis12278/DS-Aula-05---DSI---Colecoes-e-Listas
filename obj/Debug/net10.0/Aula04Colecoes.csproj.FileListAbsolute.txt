@@ -26,6 +26,7 @@ D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\refint
 D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.pdb
 D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\Aula04Colecoes.genruntimeconfig.cache
 D:\2DS\DS-Luiz\A05 17-03-2026\DS---Aula04-Colecoes-main\obj\Debug\net10.0\ref\Aula04Colecoes.dll
+<<<<<<< HEAD
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\bin\Debug\net10.0\Aula04Colecoes.exe
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\bin\Debug\net10.0\Aula04Colecoes.deps.json
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\bin\Debug\net10.0\Aula04Colecoes.runtimeconfig.json
@@ -40,3 +41,5 @@ C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05--
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\obj\Debug\net10.0\Aula04Colecoes.pdb
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\obj\Debug\net10.0\Aula04Colecoes.genruntimeconfig.cache
 C:\Users\Dennis\Downloads\DS-Aula-05---DSI---Colecoes-e-Listas-main\DS-Aula-05---DSI---Colecoes-e-Listas-main\obj\Debug\net10.0\ref\Aula04Colecoes.dll
+=======
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827

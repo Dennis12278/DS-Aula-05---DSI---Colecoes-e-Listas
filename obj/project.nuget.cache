@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "883BCPlXiTQ=",
   "success": true,
   "projectFilePath": "C:\\Users\\Dennis\\Downloads\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\DS-Aula-05---DSI---Colecoes-e-Listas-main\\Aula04Colecoes.csproj",
+=======
+  "dgSpecHash": "fAEAoIanNpA=",
+  "success": true,
+  "projectFilePath": "D:\\2DS\\DS-Luiz\\A05 17-03-2026\\DS---Aula04-Colecoes-main\\Aula04Colecoes.csproj",
+>>>>>>> ea7f1b354a9fd7306bc6a71f41b345c2022f6827
   "expectedPackageFiles": [],
   "logs": []
 }
